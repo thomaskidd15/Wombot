@@ -1,0 +1,44 @@
+SHA-256 fingerprints. The STL files are byte-for-byte the ones from the first project archive.
+
+bbef93ca15ec2dec9bbb357ff162e12fe1dbddc680e5d2f900c9aa00f65eb92f  START HERE - nozzle comparison.pdf
+601ad6f73bf40c88c47d1ca9f8206ca38e62095185540a1d8bd1309990a4e4ee  0.2 mm nozzle/1 Horn test - print first - 0.2 nozzle.3mf
+ba933f3c557a71e136b9d2c5cbe742feb33deb4fda0efa802933f78748606a51  0.2 mm nozzle/2 PLA body shells - 0.2 nozzle.3mf
+83fc1370efcb3d7f0d1c4546dafb11ff48d9273d0fa980c52dfcb2333814e6a0  0.2 mm nozzle/3 PLA all other hard parts - 0.2 nozzle.3mf
+650316c7fb0dcdcdc92dc7bb897d3d432a0dbea12556999d67701731a3072b66  0.2 mm nozzle/4 TPU parts - 0.2 nozzle - NOT ADVISED use 0.4.3mf
+9e8c8ae7e08598f20de09a94d8b6bc83f4e6a429ed3530dc063959e73fe8cbe6  0.2 mm nozzle/SETTINGS - 0.2 nozzle.txt
+c395d8aa73312d90ff68089f558dea273b0dee2ebc07f973caa2d8de5cd9b82f  0.4 mm nozzle/1 Horn test - print first - 0.4 nozzle.3mf
+1875423407a39673e3ae0a86b3ce22ed34ceb4df4e14db14c8828c330ff3ca99  0.4 mm nozzle/2 PLA body shells - 0.4 nozzle.3mf
+d192800f1bfa8ce83d8ed9518dcd2ccf56f76ddbf56d6597b1e44c0c08da74a6  0.4 mm nozzle/3 PLA all other hard parts - 0.4 nozzle.3mf
+0caf0951ca9092b2c1ad95a6dc56eb3b2aba39bee8b29784976b2446db3ccf4d  0.4 mm nozzle/4 TPU parts - 0.4 nozzle.3mf
+62149ea97419fed727ff003323b7cc75f8bf3d21b4c4a0976d5b8ebe67870e28  0.4 mm nozzle/SETTINGS - 0.4 nozzle.txt
+27c1ff7229f33f9204870a0c1ad5650b54c820b3184369eeb051ff60939f1072  0.6 mm nozzle/1 Horn test - print first - 0.6 nozzle.3mf
+b44466d252b691c493e63d92541f2229cda448b2cd536eeb910d67c14e5b3b66  0.6 mm nozzle/2 PLA body shells - 0.6 nozzle.3mf
+9dc6f5fe58a368260bbc74a801b5da29d9d571fd5408da708d13652fd87c96c1  0.6 mm nozzle/3 PLA all other hard parts - 0.6 nozzle.3mf
+d68313466d7b7a9d4b7dd8068b9919c76016f7486de65d2be0d404c61531528c  0.6 mm nozzle/4 TPU parts - 0.6 nozzle.3mf
+107d164040b046984b691c7389e2aebdcbb3092e6bd001093a6bd1e2975b234f  0.6 mm nozzle/SETTINGS - 0.6 nozzle.txt
+bb55d3e36b5bb07ba371024b2f09698a887ea35f5b4e570a2e2791002b2568fb  STL parts - same for every nozzle/TPU_arm_claws_left.stl
+0b5e51e78b590532f756c06fec0e832b5abf1ddaab98c5a4948c940d7b39de8d  STL parts - same for every nozzle/TPU_arm_claws_right.stl
+c506e391845be893515d9163bb41a7be87a17d3e155ec25a42d366bdde31c0aa  STL parts - same for every nozzle/TPU_sole_left.stl
+beef0d9b3529ca7bcf12e12a56a572b1fea2d75e25783743ea0b228a81db980b  STL parts - same for every nozzle/TPU_sole_right.stl
+56d3d604257279f8d034ae31d8882305ed615763dc014f8bb8afaf13dc7525ba  STL parts - same for every nozzle/arm_left.stl
+a80507134c2764ae810d738cf7650192666e6777ec87df377e928dc36af8a4e0  STL parts - same for every nozzle/arm_right.stl
+aa7b64b5c0452abaae2c0ef2d840457c7d0d98c78181113d75a7e00134a839ed  STL parts - same for every nozzle/bezel_nose.stl
+dff0b326deeb80f4f35e5243450a83257ee09ee7a714ad5ec79ddd9429282ec8  STL parts - same for every nozzle/ear_left.stl
+aa5325364e8927831ac476b4363e7366fb6878be3c0dd0ca7866c6bf235fcb9a  STL parts - same for every nozzle/ear_right.stl
+265949a3e36e7605e9a9755f259374a37d72b0d44796e4044a92e3798d943208  STL parts - same for every nozzle/eye_left.stl
+e8e6608a4ae573b6b4e12c4e38b133e182718e515d46ebc908fae7ac48e1868a  STL parts - same for every nozzle/eye_right.stl
+553ccca4f436e47e1da64b6720235eeecb5d300661236f7b8f3c94f79a23b29e  STL parts - same for every nozzle/foot_claws_left.stl
+f22dd120f078e3356f07f897a5139c38056f103cb3fd8673e4f2398381d8ffbd  STL parts - same for every nozzle/foot_claws_right.stl
+d46d9ee72f9c42941a18a3b12ed00e4497dfc5953466538152350f98f741deca  STL parts - same for every nozzle/foot_left.stl
+8faab8b1064ef499e3a6321e4c8d6f3b322c29130f44b60d5d4f6966568cb0c5  STL parts - same for every nozzle/foot_right.stl
+14856d38dbaf184c456ed2b7388b92c3135b183799c2b289c792fef3345bbb04  STL parts - same for every nozzle/front_shell.stl
+b31fc3fbc8e46be365cd8d8403f9ff4840bd20a58927add6f47ab35017a7fb16  STL parts - same for every nozzle/hip_lock.stl
+d492cfb71b667c8ba9c73cf4eb8cddd6bbd317ebbd53db1b2fd56c84377e1fbc  STL parts - same for every nozzle/hip_tilt_left.stl
+30ba738aba8db22648a4a005e19db91d8173bec7185f8cdc0d0f820956953aee  STL parts - same for every nozzle/hip_tilt_right.stl
+0816908cf3c8928ca19576927a29c85088118c26d90dd13424bce33095b72dbb  STL parts - same for every nozzle/hip_turn_left.stl
+3eb0bc26a55662016367faa22e455efe2f5fdc144165366acab9e336b8718815  STL parts - same for every nozzle/hip_turn_right.stl
+acc27ed49b9add6983b6020a577662fd461fb129f8b9fe62ada575c0a65eab96  STL parts - same for every nozzle/horn_test_print_first.stl
+9239b2705bc21fa7bcca0e6b6ccea92814e9962e4b54fd62a9ecc8c6504ad6f6  STL parts - same for every nozzle/rear_shell.stl
+a1bed61513da040f10a2a0ff574c97513b8162af8d41916a9fa410560409a2e4  STL parts - same for every nozzle/shin_print_2.stl
+de03cbaa40450c06f1f1c2704b0331a6dfc489aa426bfbd3bf6f5b22993ba46d  STL parts - same for every nozzle/thigh_left.stl
+914a34463484f0e424e1d94c14e6712394142838acc6043be93ca339cbebe08b  STL parts - same for every nozzle/thigh_right.stl

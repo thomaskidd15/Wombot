@@ -1,0 +1,50 @@
+WOMBOT PRINT SETTINGS, 0.2 mm NOZZLE
+Not printed or tested on a real machine. Use your own printer profile for this nozzle, then set these.
+
+Same for every part
+  Layer height           0.10 mm, first layer 0.12 mm
+  Line width             0.22 mm for all lines
+  Walls (perimeters)     8, hip_lock 11
+  Wall type              Arachne (variable width)
+  Top and bottom layers  10 each
+  Infill pattern         Gyroid. Straight lines where infill is 100%
+  Elephant foot comp.    0.10 mm
+  X-Y compensation       0 to start. Change only after the horn test.
+  Scale                  100%. Never change it.
+  Temperature and speed  From your printer profile and the filament label
+
+Where support is on
+  Shells: tree (organic). Others: normal, snug.
+  Overhang angle 40 degrees, gap 0.12 mm, 2 interface layers, everywhere
+
+Part                      Pieces  Material  Infill  Support Brim   Grams each Minutes each
+horn_test_print_first          1  PLA          40%  no      -             0.9           23
+front_shell                    1  PLA          20%  yes     -            59.8         1512
+rear_shell                     1  PLA          20%  yes     -            30.3          688
+bezel_nose                     1  PLA          25%  yes     -            15.3          331
+foot_left                      1  PLA          40%  no      -             8.1          198
+foot_right                     1  PLA          40%  no      -             8.1          198
+thigh_left                     1  PLA          40%  no      -             6.6          184
+thigh_right                    1  PLA          40%  no      -             6.6          185
+hip_turn_left                  1  PLA          40%  no      -             5.4          144
+hip_turn_right                 1  PLA          40%  no      -             5.3          144
+shin_print_2                   2  PLA          40%  no      -             3.4           82
+hip_tilt_left                  1  PLA          40%  yes     -             4.3          126
+hip_tilt_right                 1  PLA          40%  yes     -             4.3          126
+arm_left                       1  PLA          35%  yes     -             8.7          206
+arm_right                      1  PLA          35%  yes     -             8.7          206
+foot_claws_left                1  PLA          30%  yes     3 mm          4.5          138
+foot_claws_right               1  PLA          30%  yes     3 mm          4.5          138
+ear_left                       1  PLA          25%  no      -             2.0           48
+ear_right                      1  PLA          25%  no      -             2.0           48
+eye_left                       1  PLA         100%  no      -             0.8           19
+eye_right                      1  PLA         100%  no      -             0.8           18
+hip_lock                       1  PLA          60%  no      3 mm          1.0           40
+TPU_sole_left                  1  TPU 95A     100%  no      -             4.2           96
+TPU_sole_right                 1  TPU 95A     100%  no      -             4.2           95
+TPU_arm_claws_left             1  TPU 95A      40%  no      3 mm          2.7           98
+TPU_arm_claws_right            1  TPU 95A      40%  no      3 mm          2.7           98
+
+Grams include support. Minutes are rough, from a made-up generic printer.
+
+TPU: do not use this nozzle for the four TPU parts if you can avoid it. Print them with the 0.4 mm set.

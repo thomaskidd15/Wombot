@@ -1,0 +1,462 @@
+ERC report (2026-12-23T23:12:32, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 1500 mils): Symbol J1 [J1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 1500 mils): Symbol J1 [J1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 2100 mils): Symbol F1 [F1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 2100 mils): Symbol F1 [F1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 2700 mils): Symbol R1 [R1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 3300 mils): Symbol R2 [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 3900 mils): Symbol C1 [C1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 4900 mils): Symbol U11 [U11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 4900 mils): Symbol U11 [U11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 5600 mils): Symbol R27 [R27]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 6200 mils): Symbol R28 [R28]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 6800 mils): Symbol C29 [C29]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(7550 mils, 1500 mils): Symbol U1 [U1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7550 mils, 1500 mils): Symbol U1 [U1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 7800 mils): Symbol U2 [U2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 7800 mils): Symbol U2 [U2]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 2100 mils): Global Label 'IO45_NC'
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 8600 mils): Symbol L1 [L1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 8600 mils): Symbol L1 [L1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 7800 mils): Symbol C6 [C6]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(7550 mils, 5000 mils): Symbol J2 [J2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7550 mils, 5000 mils): Symbol J2 [J2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 9200 mils): Symbol C2 [C2]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 5100 mils): Global Label 'SBU1'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 8400 mils): Symbol R3 [R3]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(7100 mils, 6700 mils): Global Label 'CAM_NC24'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 5700 mils): Global Label 'SBU2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(7100 mils, 6800 mils): Global Label 'CAM_NC23'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 9800 mils): Symbol C3 [C3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 9000 mils): Symbol R4 [R4]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(7550 mils, 6700 mils): Symbol J3 [J3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7550 mils, 6700 mils): Symbol J3 [J3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 1500 mils): Symbol C16 [C16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 2100 mils): Symbol C17 [C17]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 2700 mils): Symbol R11 [R11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 10400 mils): Symbol C4 [C4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 3300 mils): Symbol C18 [C18]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(10250 mils, 3900 mils): Symbol SW2 [SW2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 3900 mils): Symbol SW2 [SW2]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 7700 mils): Global Label 'CAM_NC1'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 11000 mils): Symbol C5 [C5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 5000 mils): Symbol R12 [R12]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 5600 mils): Symbol R13 [R13]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 12000 mils): Symbol U3 [U3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 12000 mils): Symbol U3 [U3]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(10250 mils, 6700 mils): Symbol U5 [U5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 6700 mils): Symbol U5 [U5]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(10250 mils, 7400 mils): Symbol U6 [U6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 7400 mils): Symbol U6 [U6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 12000 mils): Symbol C11 [C11]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 12800 mils): Symbol L2 [L2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 12800 mils): Symbol L2 [L2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 8100 mils): Symbol C19 [C19]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 12600 mils): Symbol R5 [R5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 8700 mils): Symbol C20 [C20]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 13400 mils): Symbol C7 [C7]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(7550 mils, 11500 mils): Symbol U7 [U7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7550 mils, 11500 mils): Symbol U7 [U7]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(7100 mils, 11800 mils): Global Label 'IMU_INT'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 9300 mils): Symbol C21 [C21]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 13200 mils): Symbol R6 [R6]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 11600 mils): Global Label 'IMU_NC9'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 14000 mils): Symbol C8 [C8]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 11700 mils): Global Label 'IMU_NC10'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(12550 mils, 6700 mils): Symbol R15 [R15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 9900 mils): Symbol C22 [C22]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 11800 mils): Global Label 'IMU_NC11'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 13800 mils): Symbol R7 [R7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(12550 mils, 7300 mils): Symbol R16 [R16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 10500 mils): Symbol R14 [R14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 14600 mils): Symbol C9 [C9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(12550 mils, 7900 mils): Symbol C23 [C23]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 1500 mils): Symbol J11 [J11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 1500 mils): Symbol J11 [J11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 15200 mils): Symbol C10 [C10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 2200 mils): Symbol J12 [J12]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 2200 mils): Symbol J12 [J12]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(7100 mils, 13650 mils): Symbol U8 [U8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 13650 mils): Symbol U8 [U8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 11500 mils): Symbol C24 [C24]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 2900 mils): Symbol J13 [J13]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 2900 mils): Symbol J13 [J13]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 3600 mils): Symbol J14 [J14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 3600 mils): Symbol J14 [J14]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 4300 mils): Symbol J15 [J15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 4300 mils): Symbol J15 [J15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 12100 mils): Symbol R17 [R17]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 5000 mils): Symbol J16 [J16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 5000 mils): Symbol J16 [J16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 14450 mils): Symbol C25 [C25]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 16150 mils): Symbol D1 [D1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 16150 mils): Symbol D1 [D1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 12700 mils): Symbol R18 [R18]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 6100 mils): Symbol J21 [J21]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 6100 mils): Symbol J21 [J21]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 6800 mils): Symbol J22 [J22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 6800 mils): Symbol J22 [J22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 16150 mils): Symbol C14 [C14]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 16750 mils): Symbol D2 [D2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 16750 mils): Symbol D2 [D2]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 7500 mils): Symbol J23 [J23]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 7500 mils): Symbol J23 [J23]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(7550 mils, 15450 mils): Symbol U9 [U9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7550 mils, 15450 mils): Symbol U9 [U9]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 8200 mils): Symbol J24 [J24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 8200 mils): Symbol J24 [J24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 16750 mils): Symbol C15 [C15]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(7100 mils, 15850 mils): Global Label 'A_NC5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(7100 mils, 15950 mils): Global Label 'A_NC6'
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 17350 mils): Symbol U4 [U4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 17350 mils): Symbol U4 [U4]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 15650 mils): Global Label 'A_NC12'
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 8900 mils): Symbol J25 [J25]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 8900 mils): Symbol J25 [J25]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(8000 mils, 15750 mils): Global Label 'A_NC13'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 17350 mils): Symbol R8 [R8]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 9600 mils): Symbol J26 [J26]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 9600 mils): Symbol J26 [J26]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(2150 mils, 18150 mils): Symbol L3 [L3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 18150 mils): Symbol L3 [L3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 17950 mils): Symbol R9 [R9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 15450 mils): Symbol C26 [C26]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 10700 mils): Symbol D3 [D3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 10700 mils): Symbol D3 [D3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 18750 mils): Symbol C12 [C12]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 11300 mils): Symbol D4 [D4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 11300 mils): Symbol D4 [D4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 16050 mils): Symbol C27 [C27]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 18550 mils): Symbol R10 [R10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(7100 mils, 17750 mils): Symbol U10 [U10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 17750 mils): Symbol U10 [U10]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 11900 mils): Symbol D5 [D5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 11900 mils): Symbol D5 [D5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(2150 mils, 19350 mils): Symbol C13 [C13]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(10250 mils, 16650 mils): Symbol J4 [J4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(10250 mils, 16650 mils): Symbol J4 [J4]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(4450 mils, 19150 mils): Symbol SW1 [SW1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(4450 mils, 19150 mils): Symbol SW1 [SW1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'wombot'
+    ; warning
+    @(15200 mils, 12500 mils): Symbol D6 [D6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 12500 mils): Symbol D6 [D6]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(4700 mils, 19150 mils): Global Label 'SW_NC'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 18550 mils): Symbol C28 [C28]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 13100 mils): Symbol R23 [R23]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 19150 mils): Symbol R19 [R19]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(15200 mils, 13700 mils): Symbol R24 [R24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(17500 mils, 10700 mils): Symbol R25 [R25]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(17500 mils, 11300 mils): Symbol R26 [R26]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 19750 mils): Symbol R20 [R20]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 20350 mils): Symbol R21 [R21]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'wombot'
+    ; warning
+    @(7100 mils, 20950 mils): Symbol R22 [R22]
+
+ ** ERC messages: 150  Errors 0  Warnings 150
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
